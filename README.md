@@ -2,11 +2,11 @@
 
 # Hi, I'm hyebin-dev 👋
 
-### Aspiring Backend Developer
+### Backend Developer
 
-**Java · Spring Boot · MySQL · REST API**
+**Java · Spring Boot · MySQL**
 
-견고한 서비스 구조와 데이터 정합성을 고민하는 백엔드 개발자를 목표로 합니다.
+안정적인 서비스와 유지보수 가능한 코드를 지향합니다.
 
 [![GitHub](https://img.shields.io/badge/GitHub-hyebin--dev-181717?style=flat-square&logo=github)](https://github.com/hyebin-dev)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Website-2563EB?style=flat-square&logo=githubpages&logoColor=white)](https://hyebin-dev.github.io/)
@@ -24,32 +24,68 @@
 
 ## Tech Stack
 
-**Backend**
+**Language**
 
 ![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white)
-![WebSocket](https://img.shields.io/badge/WebSocket-STOMP-334155?style=flat-square)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-475569?style=flat-square&logoColor=white)
 
-**Database & Frontend**
+**Backend**
+
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Spring Security](https://img.shields.io/badge/Spring%20Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white)
+![Spring Data JPA](https://img.shields.io/badge/Spring%20Data%20JPA-59982D?style=flat-square&logo=spring&logoColor=white)
+![WebSocket / STOMP](https://img.shields.io/badge/WebSocket%20%2F%20STOMP-334155?style=flat-square&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-24292f?style=flat-square&logo=jsonwebtokens&logoColor=white)
+![OAuth2](https://img.shields.io/badge/OAuth2-475569?style=flat-square&logoColor=white)
+
+**Database**
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
+**Frontend**
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
 
-**Tools**
+**Build & Tools**
 
+![Gradle](https://img.shields.io/badge/Gradle-02303A?style=flat-square&logo=gradle&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![Notion](https://img.shields.io/badge/Notion-000000?style=flat-square&logo=notion&logoColor=white)
 
 ## Featured Projects
 
-| Project | Overview | Tech / Focus |
-| :--- | :--- | :--- |
-| [Build My Home](https://github.com/three-dev-team/build-my-home) | 실시간 멀티플레이어 보드게임 (팀 프로젝트) | Spring Boot, WebSocket/STOMP, React, 동시성 및 상태 동기화 |
-| [Naebang](https://github.com/hyebin-dev/naebang-real-estate) | 부동산 웹 서비스 프로젝트 | 웹 서비스 개발 |
-| [Taprun](https://github.com/hyebin-dev/taprun) | 미니게임 프로젝트 | 게임 개발 |
+### [Build My Home](https://github.com/three-dev-team/build-my-home)
+실시간 멀티플레이어 보드게임 · 팀 프로젝트
+
+- WebSocket/STOMP 기반 실시간 통신과 서버 중심 게임 상태 동기화
+- 공유 상태의 동시성 제어 및 이벤트 키 기반 중복 액션 방지
+- 플레이어 이탈 및 타임아웃 처리
+
+`Java` · `Spring Boot` · `WebSocket` · `MySQL` · `React` · [Demo Video](https://www.youtube.com/watch?v=t57Ejpxnj6k)
+
+### [Naebang](https://github.com/hyebin-dev/naebang-real-estate)
+지도 기반 부동산 매물 탐색 서비스 · 팀 프로젝트
+
+- 공공데이터 전처리 및 공통 스키마 정규화
+- 지도와 매물 목록 간 상태 동기화 및 필터링·정렬
+- 시장 동향 시각화 및 즐겨찾기 기능 구현
+
+`JavaScript` · `Kakao Maps API` · `VWorld API` · `Public Data`
+
+### [Tap Run](https://github.com/hyebin-dev/taprun)
+Java 기반 콘솔 러닝 미니게임
+
+- 객체지향 기반 공통 로직과 게임 모드 분리
+- Quiet Gap 기반 비정상 연속 입력 방지
+- `System.nanoTime()` 기반 시간 측정 및 파일 랭킹 저장·갱신
+
+`Java` · `OOP` · `File I/O` · `Exception Handling`
 
 ## Problem Solving
 
