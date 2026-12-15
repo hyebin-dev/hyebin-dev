@@ -6,7 +6,7 @@
 
 2026년 1~2월, 4인 실시간 멀티플레이 보드게임 팀 프로젝트. Java/Spring Boot, WebSocket/STOMP, MySQL, React를 사용했습니다. 프론트엔드와 백엔드를 함께 구현했으며 특히 서버 상태 관리, 게임 규칙, 동기화 및 예외 처리에 기여했습니다. 이 문서는 팀 전체 성과와 개인 기여를 구분하고, 원본 코드 복제 없이 공개 PR을 연결한 개인 포트폴리오입니다.
 
-2026-12-15 기준 연결 계정으로 조회된 작성 PR **46건**, 병합 **45건**. PR 수는 작업 기록이며 기여율이나 생산성 지표는 아닙니다. 내용은 PR 제목과 작성 설명에 기반하며 별도 재실행·성능 측정 결과는 아닙니다.
+2026-12-15 기준 연결 계정으로 조회된 작성 PR **46건**, 병합 **45건**. PR 수는 작업 기록이며 기여율이나 생산성 지표는 아닙니다. 팀 전체 PR 235건 중 본인 작성 PR 46건(19.6%), 팀 전체 병합 PR 200건 중 본인 작성 병합 PR 45건(22.5%)입니다. 이는 PR 건수 비중이며 개인 작업량이나 단독 구현 비율은 아닙니다. PR 46건 모두 diff와 변경 파일을 확인했습니다. 별도 재실행·성능 측정 결과는 아닙니다.
 
 ## 핵심 기여
 
@@ -61,6 +61,26 @@ flowchart LR
 - 메시지 수와 지연 시간을 동일 조건에서 측정하여 구조 변경 효과 검증.
 - 다중 인스턴스 확장 시 공유 상태 저장소·외부 메시지 브로커·동시성 전략 검토.
 - 팀 원본 수정, 코드 재배포, 별도 이미지 사용은 팀원 협의 및 권한 확인 후 진행.
+
+## 전체 기여 영역 (PR 46건 코드 검토)
+
+**[PR별 기여 상세 및 변경 파일 전체 목록 →](build-my-home-pr-audit.md)**
+
+아래는 대표 백엔드 기능 외에 후반 안정화와 프런트엔드 기여까지 포함한 요약입니다. 각 PR의 변경 시점과 후속 변경을 구분합니다.
+
+| 기여 영역 | 확인된 추가 내용 | PR |
+| --- | --- | --- |
+| 방 목록 및 인증 | 무작위 대기방 최대 20개, 새로고침·방 생성/입장 모달, JWT/STOMP 인증과 SPA 경로 예외 | [#12](https://github.com/three-dev-team/build-my-home/pull/12), [#15](https://github.com/three-dev-team/build-my-home/pull/15), [#27](https://github.com/three-dev-team/build-my-home/pull/27), [#35](https://github.com/three-dev-team/build-my-home/pull/35) |
+| 서버 수명주기 | 방 정리 스케줄러, DB·메모리 상태 정리, 낚시 이전 세션과 대기 타이머 정리 | [#42](https://github.com/three-dev-team/build-my-home/pull/42), [#197](https://github.com/three-dev-team/build-my-home/pull/197), [#221](https://github.com/three-dev-team/build-my-home/pull/221) |
+| 낚시 | 초기 DTO·세션·서비스, GamePage 연동, 서버 tick 제거, 시간 기준 화면 보간, 입력 잠금, 떡밥 소모·난이도·단계 개선 | [#45](https://github.com/three-dev-team/build-my-home/pull/45), [#59](https://github.com/three-dev-team/build-my-home/pull/59), [#60](https://github.com/three-dev-team/build-my-home/pull/60), [#71](https://github.com/three-dev-team/build-my-home/pull/71), [#94](https://github.com/three-dev-team/build-my-home/pull/94), [#103](https://github.com/three-dev-team/build-my-home/pull/103), [#197](https://github.com/three-dev-team/build-my-home/pull/197), [#221](https://github.com/three-dev-team/build-my-home/pull/221) |
+| 무파니 | 보드 상태, 구매·판매·전원 결정·썩음, 시세와 보유 수량 UI, 관전자 제어, 종료 예약 및 지연 조건 조정 | [#88](https://github.com/three-dev-team/build-my-home/pull/88), [#89](https://github.com/three-dev-team/build-my-home/pull/89), [#100](https://github.com/three-dev-team/build-my-home/pull/100), [#104](https://github.com/three-dev-team/build-my-home/pull/104), [#161](https://github.com/three-dev-team/build-my-home/pull/161), [#187](https://github.com/three-dev-team/build-my-home/pull/187), [#190](https://github.com/three-dev-team/build-my-home/pull/190), [#211](https://github.com/three-dev-team/build-my-home/pull/211) |
+| Swap | 보드 매핑, 서버 단계와 동기화 룰렛, 집·벨·재화 교환 규칙, 플레이어와 관전자 분리 | [#109](https://github.com/three-dev-team/build-my-home/pull/109), [#112](https://github.com/three-dev-team/build-my-home/pull/112) |
+| 재화·과일·아이템 보상 | RewardService 분리, 지급 요약·서버 uiStep, 관전자 동일 화면, 발견·획득·선택·완료 UI, 중복 입력·재료 판별 | [#83](https://github.com/three-dev-team/build-my-home/pull/83), [#106](https://github.com/three-dev-team/build-my-home/pull/106), [#147](https://github.com/three-dev-team/build-my-home/pull/147), [#148](https://github.com/three-dev-team/build-my-home/pull/148), [#149](https://github.com/three-dev-team/build-my-home/pull/149), [#153](https://github.com/three-dev-team/build-my-home/pull/153), [#154](https://github.com/three-dev-team/build-my-home/pull/154), [#208](https://github.com/three-dev-team/build-my-home/pull/208), [#211](https://github.com/three-dev-team/build-my-home/pull/211), [#232](https://github.com/three-dev-team/build-my-home/pull/232) |
+| 집·마을회관·ATM·인벤토리 | 집 단계별 UI, 레벨·재료 데이터 정규화, 관전자 화면, 집 안 오버레이 및 상태 복귀, 대출 상한/상환 안내, 상점 아이템 표시 | [#156](https://github.com/three-dev-team/build-my-home/pull/156), [#157](https://github.com/three-dev-team/build-my-home/pull/157), [#161](https://github.com/three-dev-team/build-my-home/pull/161), [#166](https://github.com/three-dev-team/build-my-home/pull/166), [#170](https://github.com/three-dev-team/build-my-home/pull/170), [#174](https://github.com/three-dev-team/build-my-home/pull/174), [#187](https://github.com/three-dev-team/build-my-home/pull/187), [#190](https://github.com/three-dev-team/build-my-home/pull/190), [#197](https://github.com/three-dev-team/build-my-home/pull/197), [#221](https://github.com/three-dev-team/build-my-home/pull/221) |
+| 공통 UI 및 보드 | 폰트·색상·캐릭터 상수, 반응형 레이아웃, DialogBox·NumberPad, 플레이어 순위/턴 순서, 한글·숫자·영문 조사, 보드 24→28칸 좌표/마커, KK 음악 | [#137](https://github.com/three-dev-team/build-my-home/pull/137), [#139](https://github.com/three-dev-team/build-my-home/pull/139), [#166](https://github.com/three-dev-team/build-my-home/pull/166), [#187](https://github.com/three-dev-team/build-my-home/pull/187), [#212](https://github.com/three-dev-team/build-my-home/pull/212), [#214](https://github.com/three-dev-team/build-my-home/pull/214), [#215](https://github.com/three-dev-team/build-my-home/pull/215), [#228](https://github.com/three-dev-team/build-my-home/pull/228), [#232](https://github.com/three-dev-team/build-my-home/pull/232) |
+| 협업·안정화 | 미병합 스케줄러 초안, 구문 수정, GameWsController 병합 충돌 해결 및 서버/프런트 중복 요청 방어 | [#41](https://github.com/three-dev-team/build-my-home/pull/41), [#198](https://github.com/three-dev-team/build-my-home/pull/198), [#208](https://github.com/three-dev-team/build-my-home/pull/208), [#224](https://github.com/three-dev-team/build-my-home/pull/224) |
+
+공통 코드·빌드 산출물·병합 충돌에 포함된 다른 팀원의 작업을 본인 단독 기능으로 세지 않습니다. #41은 미병합이며 #42와 같은 개선 과정입니다. #190의 전원 결정 후 10초 종료 예약은 #211에서 7초로 조정되었으므로 초기·후속 설계를 구분합니다.
 
 ## 개인 PR 목록
 
