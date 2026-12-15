@@ -95,6 +95,8 @@ Java 기반 콘솔 러닝 미니게임
 | Python | [python-coding-test](https://github.com/hyebin-dev/python-coding-test) |
 | SQL | [sql-coding-test](https://github.com/hyebin-dev/sql-coding-test) |
 
+[코딩테스트 유형별 자동 집계](docs/coding-test-report.md) · [집계 실행 기록](https://github.com/hyebin-dev/hyebin-dev/actions/workflows/coding-test-report.yml)
+
 ## Currently Learning
 
 - Spring Boot 기반 백엔드 아키텍처 및 테스트
