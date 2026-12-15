@@ -1,6 +1,11 @@
 name: Coding test report
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/coding_test_report.py'
+      - '.github/workflows/coding-test-report.yml'
   schedule:
     - cron: '30 0 * * *'
 permissions:
