@@ -63,9 +63,10 @@
 ### [Build My Home](https://github.com/three-dev-team/build-my-home)
 실시간 멀티플레이어 보드게임 · 팀 프로젝트 · [개인 기여 및 PR 기록](docs/build-my-home-portfolio.md)
 
-- WebSocket/STOMP 기반 실시간 통신과 서버 중심 게임 상태 동기화
-- 공유 상태의 동시성 제어 및 이벤트 키 기반 중복 액션 방지
-- 플레이어 이탈 및 타임아웃 처리
+- WebSocket/STOMP 방 목록·인증, 낚시 서버 판정과 시간 기준 화면 동기화
+- 무파니 전원 결정·Swap 교환 규칙, 보상 서비스 분리 및 중복 입력 방어
+- 방 상태 정리, 관전자·집·인벤토리 및 공통 UI 개선
+- 본인 작성 PR 46건(병합 45건) · [PR별 전체 기여 및 변경 파일](docs/build-my-home-pr-audit.md)
 
 `Java` · `Spring Boot` · `WebSocket` · `MySQL` · `React` · [Demo Video](https://www.youtube.com/watch?v=t57Ejpxnj6k) · [낚시 판정 개발기](https://hyebin-dev.github.io/posts/build-my-home-fishing/)
 
