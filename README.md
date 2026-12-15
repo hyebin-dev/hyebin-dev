@@ -67,7 +67,7 @@
 - 공유 상태의 동시성 제어 및 이벤트 키 기반 중복 액션 방지
 - 플레이어 이탈 및 타임아웃 처리
 
-`Java` · `Spring Boot` · `WebSocket` · `MySQL` · `React` · [Demo Video](https://www.youtube.com/watch?v=t57Ejpxnj6k)
+`Java` · `Spring Boot` · `WebSocket` · `MySQL` · `React` · [Demo Video](https://www.youtube.com/watch?v=t57Ejpxnj6k) · [낚시 판정 개발기](https://hyebin-dev.github.io/posts/build-my-home-fishing/)
 
 ### [Naebang](https://github.com/hyebin-dev/naebang-real-estate)
 지도 기반 부동산 매물 탐색 서비스 · 팀 프로젝트
@@ -76,16 +76,16 @@
 - 지도와 매물 목록 간 상태 동기화 및 필터링·정렬
 - 시장 동향 시각화 및 즐겨찾기 기능 구현
 
-`JavaScript` · `Kakao Maps API` · `VWorld API` · `Public Data`
+`JavaScript` · `Kakao Maps API` · `VWorld API` · `Public Data` · [가상 매물 데모](https://hyebin-dev.github.io/demos/naebang/) · [가격 정렬 개발기](https://hyebin-dev.github.io/posts/naebang-price-filters/)
 
 ### [Tap Run](https://github.com/hyebin-dev/taprun)
 Java 기반 콘솔 러닝 미니게임
 
 - 객체지향 기반 공통 로직과 게임 모드 분리
-- Quiet Gap 기반 비정상 연속 입력 방지
+- AI 대전에서 마지막 유효 입력 후 60ms 이상 지난 탭만 인정
 - `System.nanoTime()` 기반 시간 측정 및 파일 랭킹 저장·갱신
 
-`Java` · `OOP` · `File I/O` · `Exception Handling`
+`Java` · `OOP` · `File I/O` · `Exception Handling` · [플레이 GIF](https://hyebin-dev.github.io/media/taprun.gif) · [개발 회고](https://hyebin-dev.github.io/posts/taprun-retro/)
 
 ## Problem Solving
 
@@ -107,6 +107,6 @@ Java 기반 콘솔 러닝 미니게임
 
 **Keep learning, keep building.**
 
-[Explore my repositories →](https://github.com/hyebin-dev?tab=repositories)
+[분야별 저장소 목차](https://github.com/hyebin-dev/hyebin-dev/blob/main/REPOSITORIES.md) · [모든 저장소 보기 →](https://github.com/hyebin-dev?tab=repositories)
 
 </div>
