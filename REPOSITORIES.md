@@ -6,7 +6,7 @@
 
 | 프로젝트 | 구현 내용 | 둘러보기 |
 | --- | --- | --- |
-| [Build My Home](https://github.com/three-dev-team/build-my-home) | 실시간 보드게임에서 게이지 표시와 낚시 성공 판정을 분리하고 보상 중복 처리를 제어했습니다. | [시연 영상](https://www.youtube.com/watch?v=t57Ejpxnj6k) · [서버 판정 과정](https://hyebin-dev.github.io/posts/build-my-home-fishing/) |
+| [Build My Home](https://github.com/three-dev-team/build-my-home) | 실시간 보드게임에서 게이지 표시와 낚시 성공 판정을 분리하고 보상 중복 처리를 제어했습니다. | [개인 기여 및 PR 기록](docs/build-my-home-portfolio.md) · [시연 영상](https://www.youtube.com/watch?v=t57Ejpxnj6k) · [서버 판정 과정](https://hyebin-dev.github.io/posts/build-my-home-fishing/) |
 | [내방](https://github.com/hyebin-dev/naebang-real-estate) | 매물 가격을 만원 단위로 맞춘 뒤, 같은 검색 조건을 약도와 목록에 적용했습니다. | [가상 매물 12개로 체험하기](https://hyebin-dev.github.io/demos/naebang/) · [가격 정렬 과정](https://hyebin-dev.github.io/posts/naebang-price-filters/) |
 | [Tap Run](https://github.com/hyebin-dev/taprun) | Java 콘솔 게임에서 모드별로 입력을 판정하고 개인 최고 기록을 파일에 저장했습니다. | [AI 대전 GIF](https://hyebin-dev.github.io/media/taprun.gif) · [입력 처리 회고](https://hyebin-dev.github.io/posts/taprun-retro/) |
 
