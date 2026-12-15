@@ -61,7 +61,7 @@
 ## Featured Projects
 
 ### [Build My Home](https://github.com/three-dev-team/build-my-home)
-실시간 멀티플레이어 보드게임 · 팀 프로젝트
+실시간 멀티플레이어 보드게임 · 팀 프로젝트 · [개인 기여 및 PR 기록](docs/build-my-home-portfolio.md)
 
 - WebSocket/STOMP 기반 실시간 통신과 서버 중심 게임 상태 동기화
 - 공유 상태의 동시성 제어 및 이벤트 키 기반 중복 액션 방지
