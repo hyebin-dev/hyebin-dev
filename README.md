@@ -66,7 +66,7 @@
 - WebSocket/STOMP 방 목록·인증, 낚시 서버 판정과 시간 기준 화면 동기화
 - 무파니 전원 결정·Swap 교환 규칙, 보상 서비스 분리 및 중복 입력 방어
 - 방 상태 정리, 관전자·집·인벤토리 및 공통 UI 개선
-- 본인 작성 PR 46건(병합 45건) · [PR별 전체 기여 및 변경 파일](docs/build-my-home-pr-audit.md)
+- [개인 구현 상세 및 코드 증빙](docs/build-my-home-pr-audit.md)
 
 `Java` · `Spring Boot` · `WebSocket` · `MySQL` · `React` · [Demo Video](https://www.youtube.com/watch?v=t57Ejpxnj6k) · [낚시 판정 개발기](https://hyebin-dev.github.io/posts/build-my-home-fishing/)
 
