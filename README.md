@@ -18,8 +18,8 @@
 ## About Me
 
 - 컴퓨터공학 전공 | 백엔드 개발자 준비 중
-- Java와 Spring Boot 기반 웹 서비스 개발 및 REST API 설계 학습
-- 실시간 상태 동기화, 데이터 정합성, 인증 및 인가에 관심
+- Java와 Spring Boot 기반 REST API, 비동기 작업 처리 및 데이터 저장 개발
+- 데이터 정합성, 인증 및 인가, 외부 API 장애 대응과 실시간 상태 동기화에 관심
 - Java, Python, SQL 코딩테스트 풀이 기록 관리
 
 ## Tech Stack
@@ -43,22 +43,38 @@
 **Database**
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![MyBatis](https://img.shields.io/badge/MyBatis-475569?style=flat-square&logoColor=white)
+![Flyway](https://img.shields.io/badge/Flyway-CC0000?style=flat-square&logo=flyway&logoColor=white)
 
 **Frontend**
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Vue](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
 
 **Build & Tools**
 
 ![Gradle](https://img.shields.io/badge/Gradle-02303A?style=flat-square&logo=gradle&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![Notion](https://img.shields.io/badge/Notion-000000?style=flat-square&logo=notion&logoColor=white)
 
 ## Featured Projects
+
+### [진상규명 | JinSang Gyumyeong](https://github.com/Silbet/Jinsang-gyumyeong)
+AI 음성 대화 판정 및 대응 지원 서비스 · 팀 프로젝트 · [개인 기여 및 PR 기록](docs/jinsang-portfolio.md)
+
+- 전사·분석 요청 접수와 실행 분리, MySQL 기반 작업 상태 관리 및 재시작 복구
+- 중복 요청 방어, 기존 동기 API와 비동기 작업의 동시 실행 한도 공유
+- 이메일·소셜 인증, 회원별 기록 접근 제어 및 비공개 원본 저장·삭제 재시도
+- 격리 MySQL 및 합성 음성 브라우저 테스트로 주요 회귀 조건 검증
+
+`Java` · `Spring Boot` · `MySQL` · `MyBatis` · `Flyway` · `Vue` · `Docker` · [작업 처리 PR](https://github.com/Silbet/Jinsang-gyumyeong/pull/57) · [동시성 제어 PR](https://github.com/Silbet/Jinsang-gyumyeong/pull/78)
 
 ### [Build My Home](https://github.com/three-dev-team/build-my-home)
 실시간 멀티플레이어 보드게임 · 팀 프로젝트 · [개인 기여 및 PR 기록](docs/build-my-home-portfolio.md)
